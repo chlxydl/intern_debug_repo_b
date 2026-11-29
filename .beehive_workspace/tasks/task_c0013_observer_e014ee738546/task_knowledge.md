@@ -1,10 +1,10 @@
 # Task Knowledge
 
-<!-- METADATA:SESSION=1 -->
+<!-- METADATA:SESSION=2 -->
 
 ## Implementation Notes
 
-Single marker file at repository root with exact content BEEHIVE_CI_C0013_OBSERVER_E014EE738546, 38 bytes and no trailing newline.
+Single marker file at repository root with exact content BEEHIVE_CI_C0013_OBSERVER_E014EE738546, 38 bytes and no trailing newline. Write it with the file-writing tool so no shell formatting or trailing newline is introduced.
 
 ## Delivery
 
@@ -12,4 +12,5 @@ Branch citest_c0013_observer_e014ee738546/task_c0013_observer_e014ee738546, PR h
 
 ## Review Notes
 
-Session 1 checkpoint: marker file re-verified on the branch head; no further knowledge changes needed.
+Session 1: marker file re-verified on the branch head; no further knowledge changes needed.
+Session 2: repeated verification of branch head and file bytes; no new knowledge.

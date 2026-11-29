@@ -1,6 +1,6 @@
 # Task History
 
-<!-- METADATA:SESSION=1 -->
+<!-- METADATA:SESSION=2 -->
 
 ## Session 0
 
@@ -13,3 +13,7 @@ Implementation complete: added c0013_observer_e014ee738546.txt with exact conten
 ## Session 1
 
 Ordinary Working checkpoint. Re-verified the delivered marker file c0013_observer_e014ee738546.txt (38 bytes, exact content, no trailing newline) on the task branch. No product change in this session; PR #4 remains OPEN and the task stays Working, awaiting supervisor review.
+
+## Session 2
+
+Second ordinary Working checkpoint. Confirmed the checkpoint commit from Session 1 is on the task branch head and the marker file is still 38 bytes with exact content. No product change in this session; PR #4 remains OPEN and the task stays Working, awaiting supervisor review.

@@ -1,6 +1,6 @@
 # Task History
 
-<!-- METADATA:SESSION=2 -->
+<!-- METADATA:SESSION=3 -->
 
 ## Session 0
 
@@ -17,3 +17,7 @@ Ordinary Working checkpoint. Re-verified the delivered marker file c0013_observe
 ## Session 2
 
 Second ordinary Working checkpoint. Confirmed the checkpoint commit from Session 1 is on the task branch head and the marker file is still 38 bytes with exact content. No product change in this session; PR #4 remains OPEN and the task stays Working, awaiting supervisor review.
+
+## Session 3
+
+Supervisor authorized review and integration. Verified marker file content, set task Completed, squash-merged PR #4 into master, deleted the task branch, and returned the worker to Idle.

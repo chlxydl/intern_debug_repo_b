@@ -1,6 +1,6 @@
 # Task Knowledge
 
-<!-- METADATA:SESSION=2 -->
+<!-- METADATA:SESSION=3 -->
 
 ## Implementation Notes
 
@@ -8,7 +8,11 @@ Single marker file at repository root with exact content BEEHIVE_CI_C0013_OBSERV
 
 ## Delivery
 
-Branch citest_c0013_observer_e014ee738546/task_c0013_observer_e014ee738546, PR https://github.com/chlxydl/intern_debug_repo_b/pull/4, state OPEN and awaiting supervisor review. Not merged.
+Branch citest_c0013_observer_e014ee738546/task_c0013_observer_e014ee738546, PR https://github.com/chlxydl/intern_debug_repo_b/pull/4.
+
+## Outcome
+
+Merged via squash of PR #4 into master; marker file has no trailing newline; task marked Completed and worker returned to Idle.
 
 ## Review Notes
 

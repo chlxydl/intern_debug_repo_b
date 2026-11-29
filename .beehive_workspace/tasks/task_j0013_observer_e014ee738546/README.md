@@ -1,6 +1,6 @@
 # task_j0013_observer_e014ee738546
 
-<!-- METADATA:STATUS=Open,ASSIGNEE=citest_j0013_observer_e014ee738546 -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_j0013_observer_e014ee738546 -->
 
 ## Goal
 

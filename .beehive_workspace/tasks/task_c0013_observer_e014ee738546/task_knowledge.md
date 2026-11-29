@@ -5,3 +5,7 @@
 ## Implementation Notes
 
 Single marker file at repository root with exact content BEEHIVE_CI_C0013_OBSERVER_E014EE738546.
+
+## Delivery
+
+Branch citest_c0013_observer_e014ee738546/task_c0013_observer_e014ee738546, PR https://github.com/chlxydl/intern_debug_repo_b/pull/4.

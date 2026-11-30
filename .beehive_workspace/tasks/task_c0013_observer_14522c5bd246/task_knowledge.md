@@ -1,0 +1,11 @@
+# Task Knowledge
+
+<!-- METADATA:SESSION=0 -->
+
+## Technical Details
+
+This task creates a single observer anchor marker file at the repository root, used to verify the CI observer path end to end.
+
+## Implementation Notes
+
+Single marker file `c0013_observer_14522c5bd246.txt` at the repository root with exact content `BEEHIVE_CI_C0013_OBSERVER_14522C5BD246`.

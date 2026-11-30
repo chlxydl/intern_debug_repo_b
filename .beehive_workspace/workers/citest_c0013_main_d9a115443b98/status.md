@@ -1,14 +1,19 @@
 # citest_c0013_main_d9a115443b98 - 状态
 
-<!-- METADATA:STATUS=Idle,TASK=,PR=N/A -->
+<!-- METADATA:STATUS=Working,TASK=task_c0013_b_d9a115443b98,PR=https://github.com/chlxydl/intern_debug_repo_b/pull/11 -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_c0013_main_d9a115443b98 |
-| Status | Idle |
-| Current Task |  |
-| PR | N/A |
+| Status | Working |
+| Current Task | task_c0013_b_d9a115443b98 |
+| PR | https://github.com/chlxydl/intern_debug_repo_b/pull/11 |
+
+## Checklist
+
+- 当前任务：task_c0013_b_d9a115443b98，Session：0
 
 ## 最近进展
 
-- 任务 task_c0013_a_d9a115443b98 已经主管批准，通过 PR #10 squash merge 完成；Worker 回到 Idle。
+- 任务 task_c0013_a_d9a115443b98 已经主管批准，通过 PR #10 squash merge 完成。
+- 已创建并接受任务 task_c0013_b_d9a115443b98，PR #11 已开启。

@@ -9,3 +9,7 @@ This task creates a single observer anchor marker file at the repository root, u
 ## Implementation Notes
 
 Single marker file `c0013_observer_14522c5bd246.txt` at the repository root with exact content `BEEHIVE_CI_C0013_OBSERVER_14522C5BD246`.
+
+## Delivery
+
+Branch citest_c0013_observer_14522c5bd246/task_c0013_observer_14522c5bd246, PR https://github.com/chlxydl/intern_debug_repo_b/pull/12.

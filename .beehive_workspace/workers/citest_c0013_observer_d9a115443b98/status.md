@@ -1,12 +1,18 @@
 # citest_c0013_observer_d9a115443b98 - 状态
 
-<!-- METADATA:STATUS=Idle,TASK=,PR= -->
+<!-- METADATA:STATUS=Working,TASK=task_c0013_observer_d9a115443b98,PR=https://github.com/chlxydl/intern_debug_repo_b/pull/9 -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_c0013_observer_d9a115443b98 |
-| Status | Idle |
-| Current Task |  |
-| PR | N/A |
+| Status | Working |
+| Current Task | task_c0013_observer_d9a115443b98 |
+| PR | https://github.com/chlxydl/intern_debug_repo_b/pull/9 |
+
+## Checklist
+
+- 当前任务：task_c0013_observer_d9a115443b98，Session：0
 
 ## 最近进展
+
+- 接单 task_c0013_observer_d9a115443b98，分支 citest_c0013_observer_d9a115443b98/task_c0013_observer_d9a115443b98，PR #9。

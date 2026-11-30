@@ -5,3 +5,7 @@
 ## Implementation Notes
 
 Single marker file at repository root with exact content BEEHIVE_CI_C0013_OBSERVER_D9A115443B98, no trailing newline. Write it with the file-writing tool.
+
+## Delivery
+
+Branch citest_c0013_observer_d9a115443b98/task_c0013_observer_d9a115443b98, PR https://github.com/chlxydl/intern_debug_repo_b/pull/9.

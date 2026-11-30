@@ -3,7 +3,7 @@
   "version": 2,
   "schema": "beehive.workspace.v2",
   "workspace_alias": "intern_debug_repo",
-  "display_name": "citest_c0013_20261130_150225_79856de6_69ccb77052",
+  "display_name": "citest_c0013_20261130_160223_cc84ef56_b9549a3b4f",
   "provider": "github",
   "provider_binding": {
     "provider": "github",

@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-- Accepted cycle A and pushed its delivery to PR #18; the pull request is ready for review and integration is pending approval.
+- Session 1 checkpoint: confirmed the cycle A delivery remains review-ready on PR #18; the pull request is open and unmerged.

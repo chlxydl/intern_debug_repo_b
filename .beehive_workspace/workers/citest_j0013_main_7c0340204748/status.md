@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-- Session 2: reviewed and integrated the cycle A delivery through PR #18; task handoff is complete and the worker is ready for new work.
+- Session 2: reviewed and integrated the cycle B delivery through PR #19; task handoff is complete and the worker is ready for new work.

@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-- Accepted cycle B and opened PR #19 for its reviewable delivery.
+- Accepted cycle B and pushed its delivery to PR #19; the pull request is ready for review and integration is pending approval.

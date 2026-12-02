@@ -1,6 +1,6 @@
 # task_j0024_a_599209246d2a
 
-<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_j0024_599209246d2a_worker_1 -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_j0024_599209246d2a_worker_1 -->
 
 独立完成 J0024 业务目标 A，与目标 B 从当前同一业务基线（master fdbf73f756750d1058c81dbed1c7b11121928932）分别独立开展。指定承接人：仅 citest_j0024_599209246d2a_worker_1。
 

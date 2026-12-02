@@ -1,13 +1,13 @@
 # citest_j0024_599209246d2a_worker_2 - 状态
 
-<!-- METADATA:STATUS=Working,TASK=task_j0024_b_599209246d2a,PR=https://github.com/chlxydl/intern_debug_repo_b/pull/16 -->
+<!-- METADATA:STATUS=Idle,TASK=,PR=N/A -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_j0024_599209246d2a_worker_2 |
-| Status | Working |
-| Current Task | task_j0024_b_599209246d2a |
-| PR | https://github.com/chlxydl/intern_debug_repo_b/pull/16 |
+| Status | Idle |
+| Current Task |  |
+| PR | N/A |
 
 ## 最近进展
-- 已接受 task_j0024_b_599209246d2a，任务分支与 OPEN PR 已建立（base=master）。
+- task_j0024_b_599209246d2a 已按授权 squash 合并 PR #16 到 master，本地副本已同步到最新 origin/master。

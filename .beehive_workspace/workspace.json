@@ -8,7 +8,7 @@
   "provider_binding": {
     "provider": "github",
     "workspace_alias": "ci_c0017_af1bb2ad2665",
-    "repo_root": "/ci-state/beehive/state/v1/ci_c0017_af1bb2ad2665/source",
+    "repo_root": "/var/lib/beehive-ci/state/state/v1/ci_c0017_af1bb2ad2665/source",
     "remote_name": "remote-0",
     "remote_url": "git@github.com:chlxydl/intern_debug_repo_b.git",
     "binding_ref": "github:chlxydl/intern_debug_repo_b",
@@ -63,7 +63,7 @@
   "repo_url": "git@github.com:chlxydl/intern_debug_repo_b.git",
   "source_kind": "remote",
   "source_address": "git@github.com:chlxydl/intern_debug_repo_b.git",
-  "local_path": "/ci-state/beehive/state/v1/ci_c0017_af1bb2ad2665/source",
+  "local_path": "/var/lib/beehive-ci/state/state/v1/ci_c0017_af1bb2ad2665/source",
   "metadata_mode": "repo_dotdir",
   "metadata_branch": "",
   "metadata_cache_path": "",
@@ -71,6 +71,6 @@
   "user_visible": true,
   "local_enabled": true,
   "generation": 1,
-  "repo_root": "/ci-state/beehive/state/v1/ci_c0017_af1bb2ad2665/source",
-  "metadata_path": "/ci-state/beehive/state/v1/ci_c0017_af1bb2ad2665/source/.beehive_workspace"
+  "repo_root": "/var/lib/beehive-ci/state/state/v1/ci_c0017_af1bb2ad2665/source",
+  "metadata_path": "/var/lib/beehive-ci/state/state/v1/ci_c0017_af1bb2ad2665/source/.beehive_workspace"
 }

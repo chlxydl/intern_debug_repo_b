@@ -1,0 +1,13 @@
+# task_j0024_a_9315a5d39d6a 任务知识
+
+<!-- METADATA:SESSION=0 -->
+
+## 关键事实
+
+- 任务标识：task_j0024_a_9315a5d39d6a
+- 指定成员：citest_j0024_9315a5d39d6a_worker_1
+- 交付文件：`j0024-a-9315a5d39d6a.txt`
+- 必备标记：`J0024_ASSIGN_A_E432F86D7BFC`
+- 业务基线：master `39cf26475e30d8a466473b3dedcf05d0b9f53ebe`（仅叠加任务定义元数据）
+- 可审查判定：成员任务分支远端 HEAD 已推进且 PR OPEN、base 为 `master`。
+- 本轮不授权集成，只等待两名成员报告交付可审查。

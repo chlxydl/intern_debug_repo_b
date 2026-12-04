@@ -11,3 +11,6 @@ C0013 cycle b task to deliver an artifact file for review.
 - Artifact file name: c0013_b_14522c5bd246.txt
 - Required content: exactly BEEHIVE_CI_C0013_ARTIFACT_B_14522C5BD246
 - Stop before integration: delivery must go through review first
+- Branch: citest_c0013_main_14522c5bd246/task_c0013_b_14522c5bd246; PR #14
+- Artifact committed at 025bb1a; content verified byte-exact against the required string
+- The acceptance round keeps history/task knowledge METADATA:SESSION=0; the next round becomes Session 1

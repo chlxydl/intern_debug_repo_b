@@ -1,0 +1,6 @@
+# Task A delivery - task_j0024_a_10bdadad545a
+
+Task: task_j0024_a_10bdadad545a
+Owner: citest_j0024_10bdadad545a_worker_1
+
+J0024_ASSIGN_A_ED8A6F490269

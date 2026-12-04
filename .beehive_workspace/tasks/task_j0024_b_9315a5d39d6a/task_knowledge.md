@@ -1,6 +1,6 @@
 # task_j0024_b_9315a5d39d6a 任务知识
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 ## 关键事实
 
@@ -13,3 +13,4 @@
 - 本轮不授权集成，只等待两名成员报告交付可审查。
 - 接单分支：`citest_j0024_9315a5d39d6a_worker_2/task_j0024_b_9315a5d39d6a`。
 - 对应 PR：https://github.com/chlxydl/intern_debug_repo_b/pull/31（OPEN，base `master`）。
+- Session 1：Lead 授权合并；B 分支已适配含 A 交付的 master `b225859`，仅保留 B 交付及 B 元数据，PR #31 获准合并。

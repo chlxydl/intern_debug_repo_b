@@ -1,6 +1,6 @@
 # task_j0024_b_5c145b8ee1ab
 
-<!-- METADATA:STATUS=Open,ASSIGNEE=citest_j0024_5c145b8ee1ab_worker_2 -->
+<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_j0024_5c145b8ee1ab_worker_2 -->
 
 ## 任务标识
 

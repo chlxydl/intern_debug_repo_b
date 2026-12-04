@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-- Session 1：B 分支已适配最新 master 并完成收口，PR #31 获授权合并。
+- Session 1：B 分支已适配最新 master `9cb190c` 并完成收口，PR #31 获授权合并。

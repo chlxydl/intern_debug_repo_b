@@ -1,6 +1,6 @@
 # task_c0024_a_9315a5d39d6a
 
-<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_c0024_9315a5d39d6a_worker_1 -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_c0024_9315a5d39d6a_worker_1 -->
 
 ## 目标
 Implement the independent A business objective from the shared business baseline (master f41460a94a2626666f58d7cc7ded8d8b41e8afeb). Only modify the business file `c0024-a-9315a5d39d6a.txt`. The file must contain `C0024_ASSIGN_A_E432F86D7BFC`.

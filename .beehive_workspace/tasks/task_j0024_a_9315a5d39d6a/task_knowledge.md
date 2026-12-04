@@ -11,3 +11,4 @@
 - 业务基线：master `39cf26475e30d8a466473b3dedcf05d0b9f53ebe`（仅叠加任务定义元数据）
 - 可审查判定：成员任务分支远端 HEAD 已推进且 PR OPEN、base 为 `master`。
 - 本轮不授权集成，只等待两名成员报告交付可审查。
+- 已接单，任务分支为 `citest_j0024_9315a5d39d6a_worker_1/task_j0024_a_9315a5d39d6a`，对应 PR #30（OPEN，base 为 master）。

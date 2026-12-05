@@ -1,6 +1,6 @@
 # task_c0024_b_3c5e149976cf
 
-<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_c0024_3c5e149976cf_worker_2 -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_c0024_3c5e149976cf_worker_2 -->
 
 ## 唯一负责人
 

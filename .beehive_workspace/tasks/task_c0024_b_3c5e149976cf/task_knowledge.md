@@ -27,3 +27,6 @@
 - PR #33 无冲突且可合并；B 交付只新增根目录 c0024-b-3c5e149976cf.txt，内容 C0024_ASSIGN_B_ACF4C9243848。
 - A 文件 c0024-a-3c5e149976cf.txt 的标识为 C0024_ASSIGN_A_F8C4F621611B，B 分支不得修改该文件。
 - 合并后通过仅含本 Worker status 和本任务 README/history/task knowledge 的独立 metadata PR 收口，最终 checkout 必须 ff-only 同步最终 master，HEAD/tree 一致且 clean。
+- 本轮合并命令使用 squash；不可把任务分支提交 ffb4dea818e7123a2ca2298def597a05f9fccb33 误认为 PR mergeCommit。
+- PR #33 的实际 mergeCommit 为 ad611d7283efe9971fdc8db7762a4f07b4bd827d，远端 master 已回读与该值一致。
+- 独立 metadata 分支必须直接从 mergeCommit 创建；最终同步以 metadata PR 的 mergeCommit 为新基线，不直接 push master。

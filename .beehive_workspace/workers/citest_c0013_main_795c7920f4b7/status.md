@@ -1,14 +1,14 @@
 # citest_c0013_main_795c7920f4b7 - 状态
 
-<!-- METADATA:STATUS=Idle,TASK=,PR=N/A -->
+<!-- METADATA:STATUS=Working,TASK=task_c0013_b_795c7920f4b7,PR=https://github.com/chlxydl/intern_debug_repo_b/pull/40 -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_c0013_main_795c7920f4b7 |
-| Status | Idle |
-| Current Task |  |
-| PR | N/A |
+| Status | Working |
+| Current Task | task_c0013_b_795c7920f4b7 |
+| PR | https://github.com/chlxydl/intern_debug_repo_b/pull/40 |
 
 ## 最近进展
 
-`task_c0013_a_795c7920f4b7` completed review and authorized integration handoff in Session 2; the Worker is ready for new work.
+Accepted `task_c0013_b_795c7920f4b7` and opened review PR #40; adding and verifying the exact artifact follows.

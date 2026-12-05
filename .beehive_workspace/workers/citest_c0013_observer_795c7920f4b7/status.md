@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-已创建并接收任务，PR 已创建且保持 OPEN；正在实现指定 marker 文件。
+已完成并响应授权的普通 Working checkpoint；marker 文件无产品改动，任务保持 Working，PR #38 保持 OPEN。

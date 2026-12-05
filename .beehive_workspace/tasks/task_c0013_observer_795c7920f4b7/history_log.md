@@ -1,6 +1,6 @@
 # Task History
 
-<!-- METADATA:SESSION=2 -->
+<!-- METADATA:SESSION=3 -->
 
 ## Session 0
 
@@ -15,3 +15,7 @@ Working checkpoint (authorized Stop-hook integration probe A). No product change
 ## Session 2
 
 Working checkpoint (authorized Stop-hook integration probe B). No product change; marker file verified byte-for-byte; PR #38 remains OPEN, task remains InProgress.
+
+## Session 3
+
+Supervisor authorized review, integration, and completion. Verified exact task identity, marker file bytes, delivery diff, and mergeability; set task Completed and returned worker to Idle. Session 3 completion commit, PR #38 squash merge into master, and remote readback verified.

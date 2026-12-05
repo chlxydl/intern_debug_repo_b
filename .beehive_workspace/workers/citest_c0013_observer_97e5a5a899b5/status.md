@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-Session 1 普通工作检查点：已复核标记文件交付与 PR #41，PR 保持 OPEN，任务继续 Working，未合并。
+Session 2 ordinary checkpoint: verified the delivered marker and PR #41; task remains Working and PR remains OPEN, with no merge.

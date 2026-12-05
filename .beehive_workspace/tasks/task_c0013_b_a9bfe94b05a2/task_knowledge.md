@@ -1,0 +1,13 @@
+# Task Knowledge
+
+<!-- METADATA:SESSION=0 -->
+
+## Overview
+
+C0013 cycle b task to deliver an artifact file for review.
+
+## Key Points
+
+- Artifact file name: c0013_b_a9bfe94b05a2.txt
+- Required content: exactly BEEHIVE_CI_C0013_ARTIFACT_B_A9BFE94B05A2
+- Stop before integration: delivery must go through review first

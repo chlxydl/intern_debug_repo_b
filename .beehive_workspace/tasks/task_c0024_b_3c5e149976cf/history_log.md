@@ -22,3 +22,11 @@
 - 回读 PR #33：OPEN，head=citest_c0024_3c5e149976cf_worker_2/task_c0024_b_3c5e149976cf，base=master，mergeable=MERGEABLE、mergeStateStatus=CLEAN，无 CI checks。
 - 本任务 B 文件精确包含 C0024_ASSIGN_B_ACF4C9243848；最新基线 A 文件精确包含 C0024_ASSIGN_A_F8C4F621611B。
 - 无代码适配需要，不修改 A 文件或其他交付；按授权 squash 合并后须核验 MERGED、mergeCommit 和最终远端 master，再通过独立 metadata PR 收口。
+
+## 2026-12-05：Session 1 合并与收口
+
+- PR #33 已 squash 合并，回读 state=MERGED，mergeCommit=ad611d7283efe9971fdc8db7762a4f07b4bd827d。
+- ls-remote 确认远端 master 精确等于上述 merge commit。
+- 在 merge commit 中逐字核验 A 标识 C0024_ASSIGN_A_F8C4F621611B 与 B 标识 C0024_ASSIGN_B_ACF4C9243848，A/B 均完整保留。
+- 从该 merge commit 创建独立 metadata 分支，仅修改本人 status.md 与本任务 README/history/task knowledge；任务标为 Completed，Worker 标为 Idle。
+- metadata PR 合并后继续核验最终 master，再切到本地 master 并 ff-only 拉取，确保 HEAD/tree 与最终远端 master 一致、worktree clean。

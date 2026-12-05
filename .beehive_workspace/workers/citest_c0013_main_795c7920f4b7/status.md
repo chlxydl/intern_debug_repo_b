@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-Accepted `task_c0013_b_795c7920f4b7` and opened review PR #40; adding and verifying the exact artifact follows.
+PR #40 contains the verified exact artifact; Session 1 completed an ordinary Working checkpoint and Stop-hook correction, leaving the task Working and the PR OPEN for review.

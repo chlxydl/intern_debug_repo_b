@@ -1,6 +1,10 @@
 # Task History
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
+
+## Session 1
+
+Ordinary Working checkpoint: verified the existing marker-file delivery and confirmed PR #41 remains OPEN; kept the task Working and made no product change.
 
 ## Session 0
 

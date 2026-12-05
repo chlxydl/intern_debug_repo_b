@@ -1,12 +1,14 @@
 # citest_c0013_observer_97e5a5a899b5 - 状态
 
-<!-- METADATA:STATUS=Idle,TASK=,PR= -->
+<!-- METADATA:STATUS=Working,TASK=task_c0013_observer_97e5a5a899b5,PR=https://github.com/chlxydl/intern_debug_repo_b/pull/41 -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_c0013_observer_97e5a5a899b5 |
-| Status | Idle |
-| Current Task |  |
-| PR | N/A |
+| Status | Working |
+| Current Task | task_c0013_observer_97e5a5a899b5 |
+| PR | https://github.com/chlxydl/intern_debug_repo_b/pull/41 |
 
 ## 最近进展
+
+已创建并接受 task_c0013_observer_97e5a5a899b5，任务 PR 已开启，准备实现标记文件。

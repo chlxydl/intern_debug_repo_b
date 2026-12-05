@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-已完成并响应授权的普通 Working checkpoint；marker 文件无产品改动，任务保持 Working，PR #38 保持 OPEN。
+已完成第二个授权的普通 Working checkpoint；再次验证 marker 文件且无产品改动，任务保持 Working，PR #38 保持 OPEN。

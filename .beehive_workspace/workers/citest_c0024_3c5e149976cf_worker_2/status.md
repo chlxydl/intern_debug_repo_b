@@ -11,6 +11,7 @@
 
 ## 最近进展
 
-- 从远端 master 基线 4b751380675652bc7745921c279be7d4cef79f72 接单，任务状态为 InProgress，Session 为 0。
-- 新增唯一业务文件 c0024-b-3c5e149976cf.txt，内容为 C0024_ASSIGN_B_ACF4C9243848。
-- 保持 Working，等待 Lead 审查 PR #33；不合并、不关闭、不转 Idle。
+- Session 1：Lead 已明确授权审查并合并 B；读取 Working Playbook，核实远端 master 为 A 合并基线 d6ee74ea35b71e27e336d92fe2d1973b2e26d955。
+- PR #33 回读 OPEN，head 为本任务分支、base 为 master，mergeable=MERGEABLE、mergeStateStatus=CLEAN；实际业务改动仅 B 文件，标识保持 C0024_ASSIGN_B_ACF4C9243848。
+- A 文件 c0024-a-3c5e149976cf.txt 在最新基线中保留 C0024_ASSIGN_A_F8C4F621611B，本分支无需代码适配，不得改动 A 文件。
+- 下一步按已授权流程合并 PR #33，回读 mergeCommit 与远端 master，再通过独立 metadata PR 完成收口和最终同步。

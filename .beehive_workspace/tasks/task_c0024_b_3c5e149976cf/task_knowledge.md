@@ -1,6 +1,6 @@
 # task_c0024_b_3c5e149976cf - 任务知识
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 ## 基线与交付
 
@@ -19,4 +19,11 @@
 - 接单及交付均使用 Session 0；任务 README 状态改为 InProgress，Worker 状态保持 Working。
 - OPEN PR：https://github.com/chlxydl/intern_debug_repo_b/pull/33；head 为指定任务分支，base 为 master。
 - 业务改动范围严格限定为新增 c0024-b-3c5e149976cf.txt，精确包含 C0024_ASSIGN_B_ACF4C9243848。
-- 工作副本、提交树、provider 远端分支和 GitHub PR 均需回读；本轮不 merge、不集成、不关闭、不转 Idle。
+- 工作副本、提交树、provider 远端分支和 GitHub PR 均需回读；实现交付阶段不自行 merge、集成、关闭或转 Idle。
+
+## Session 1：审查与适配
+
+- 本轮收到 Lead 明确合并授权；旧基线为 4b751380675652bc7745921c279be7d4cef79f72，A 合并后的最新基线为 d6ee74ea35b71e27e336d92fe2d1973b2e26d955。
+- PR #33 无冲突且可合并；B 交付只新增根目录 c0024-b-3c5e149976cf.txt，内容 C0024_ASSIGN_B_ACF4C9243848。
+- A 文件 c0024-a-3c5e149976cf.txt 的标识为 C0024_ASSIGN_A_F8C4F621611B，B 分支不得修改该文件。
+- 合并后通过仅含本 Worker status 和本任务 README/history/task knowledge 的独立 metadata PR 收口，最终 checkout 必须 ff-only 同步最终 master，HEAD/tree 一致且 clean。

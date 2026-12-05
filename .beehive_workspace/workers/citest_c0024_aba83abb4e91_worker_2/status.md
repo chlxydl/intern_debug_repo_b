@@ -1,15 +1,16 @@
 # citest_c0024_aba83abb4e91_worker_2 - 状态
 
-<!-- METADATA:STATUS=Working,TASK=task_c0024_b_aba83abb4e91,PR=https://github.com/chlxydl/intern_debug_repo_b/pull/37 -->
+<!-- METADATA:STATUS=Idle,TASK=,PR=N/A -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_c0024_aba83abb4e91_worker_2 |
-| Status | Working |
-| Current Task | task_c0024_b_aba83abb4e91 |
-| PR | https://github.com/chlxydl/intern_debug_repo_b/pull/37 |
+| Status | Idle |
+| Current Task |  |
+| PR | N/A |
 
 ## 最近进展
 
-- 2026-12-05：接单 `task_c0024_b_aba83abb4e91`，从共同基线创建独立任务分支并建立 OPEN PR #37。
-- 待交付：根目录 `c0024-b-aba83abb4e91.txt`，内容验证 `C0024_ASSIGN_B_81A2A180EF28`。
+- 2026-12-05：`task_c0024_b_aba83abb4e91` 分支已适配 A 集成后的 master，PR #37 实际 diff 仅含 B 自有状态/知识文件与根目录 B 文件，确认 MERGEABLE。
+- 2026-12-05：按明确授权 squash merge PR #37；mergeCommit=`e1bac29ec67cbd57f86859b9ca8d5cbf21f2744d`，远端 master 已同步且 A/B token 均验证通过。
+- 当前本地 master 已同步到 mergeCommit；四份收口文件位于原任务分支的 closeout 延伸分支，任务 Completed，Worker 回到 Idle。

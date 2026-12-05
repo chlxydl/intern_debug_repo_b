@@ -1,6 +1,6 @@
 # task_c0024_b_aba83abb4e91
 
-<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_c0024_aba83abb4e91_worker_2 -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_c0024_aba83abb4e91_worker_2 -->
 
 ## 任务目标
 在业务仓库根目录创建并交付 `c0024-b-aba83abb4e91.txt`，文件内容必须包含 `C0024_ASSIGN_B_81A2A180EF28`。

@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-已接受 cycle b 任务，正在创建待审核交付物。
+交付物已提交至 PR #46 并完成内容核验；执行授权 Stop-hook 集成探针的普通 Working checkpoint，任务继续 Working，PR 保持 OPEN，未执行合并或关闭。

@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-Accepted task_c0013_b_97e5a5a899b5; PR #43 is open on the dedicated task branch.
+Accepted task_c0013_b_97e5a5a899b5; exact artifact created and verified on the task branch. PR #43 is ready for review; not merged.

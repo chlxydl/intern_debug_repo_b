@@ -1,6 +1,6 @@
 # Task History
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 ## Session 0
 
@@ -9,3 +9,7 @@
 ## 2026-12-05 Acceptance
 
 Accepted by citest_c0013_observer_a9bfe94b05a2 on branch `citest_c0013_observer_a9bfe94b05a2/task_c0013_observer_a9bfe94b05a2`; Pull Request: https://github.com/chlxydl/intern_debug_repo_b/pull/44. Hosted readback confirmed PR #44 is OPEN, sources the task branch, and targets `master`. Session remains 0 for this acceptance round.
+
+## Session 1
+
+2026-12-05: Ordinary Working checkpoint. Verified the committed marker file has the exact requested content, with no pending business changes. PR #44 remains OPEN on the same task branch targeting `master`; task remains Working and no merge or close action was performed.

@@ -11,3 +11,4 @@ C0013 cycle a task to deliver an artifact file for review.
 - Artifact file name: c0013_a_a9bfe94b05a2.txt
 - Required content: exactly BEEHIVE_CI_C0013_ARTIFACT_A_A9BFE94B05A2
 - Stop before integration: delivery must go through review first
+- Branch: citest_c0013_main_a9bfe94b05a2/task_c0013_a_a9bfe94b05a2; PR #45

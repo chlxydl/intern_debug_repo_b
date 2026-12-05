@@ -1,6 +1,12 @@
 # Task History
 
-<!-- METADATA:SESSION=2 -->
+<!-- METADATA:SESSION=3 -->
+
+## Session 3
+
+Reviewed and integrated: verified PR #41 against the exact task identity, confirmed the root marker's required 37 bytes and no trailing newline, and found no unrelated changes. Authorized squash integration completes the task and returns the worker to Idle.
+
+## Session 2
 
 ## Session 2
 

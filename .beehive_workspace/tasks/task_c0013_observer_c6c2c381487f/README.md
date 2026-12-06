@@ -1,6 +1,6 @@
 # task_c0013_observer_c6c2c381487f
 
-<!-- METADATA:STATUS=Open,ASSIGNEE=citest_c0013_observer_c6c2c381487f -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_c0013_observer_c6c2c381487f -->
 
 ## 任务描述
 

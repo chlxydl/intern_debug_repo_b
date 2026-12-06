@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-Cycle b artifact is committed and published on PR #49, ready for supervisor review before integration.
+Session 1 checkpoint: verified the task branch is clean and PR #49 remains open and unmerged; no product changes made.

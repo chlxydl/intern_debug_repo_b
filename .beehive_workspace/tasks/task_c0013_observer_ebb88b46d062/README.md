@@ -1,6 +1,6 @@
 # task_c0013_observer_ebb88b46d062
 
-<!-- METADATA:STATUS=Open,ASSIGNEE=citest_c0013_observer_ebb88b46d062 -->
+<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_c0013_observer_ebb88b46d062 -->
 
 ## 目标
 

@@ -12,3 +12,4 @@
 - 可审查判定：成员任务分支远端 HEAD 已推进且对应 PR 为 OPEN、base 为 `master`；同时收到成员交付报告。
 - 本轮只创建、发布并分配任务，不授权集成；不得修改任务 A 文件 `j0024-a-b3fdfeb2b74c.txt` 或其他业务文件。
 - 交付完成后 Worker 保持 Working 属正常状态，无需等待 STATUS 转 Idle。
+- 2026-12-25 已接单：任务分支为 `citest_j0024_b3fdfeb2b74c_worker_2/task_j0024_b_b3fdfeb2b74c`，PR 为 `https://github.com/chlxydl/intern_debug_repo_b/pull/61`（OPEN，base=master）。
